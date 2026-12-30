@@ -227,6 +227,6 @@ Apache-2.0. See [`LICENSE`](LICENSE).
   </picture>
 </a>
 
-Made by [Morten Victor Nordbye](https://github.com/mortennordbye)
+Made by [Morten Victor Nordbye](https://nordbye.it)
 
 </div>
